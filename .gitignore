@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# EventHive — .gitignore for a PostgreSQL SQL project
+# ---------------------------------------------------------------------------
+
+# --- Credentials and local environment (never commit these) ----------------
+.env
+.env.*
+*.env
+.pgpass
+pgpass.conf
+*.pgpass
+
+# --- PostgreSQL client / server local artifacts ----------------------------
+# Local data directories (if a cluster is ever initialised inside the repo)
+pgdata/
+postgres-data/
+data/
+
+# Logs, pid/lock files, and database dumps / backups
+*.log
+*.pid
+*.lock
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# --- psql / query output ----------------------------------------------------
+.psql_history
+psql_history
+*.out
+
+# --- Editors and tooling ----------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/settings.local.json
+
+# --- Operating system files -------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
