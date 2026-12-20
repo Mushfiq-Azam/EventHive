@@ -375,7 +375,7 @@ Notes:
 | ---- | ---- |
 | **GitHub Repository** | https://github.com/Mushfiq-Azam/EventHive |
 | **Entity Relationship Diagram** | https://lucid.app/lucidchart/edd0703a-e748-4c8c-a5d6-d308ce97ddab/edit?viewport_loc=-204%2C-497%2C2663%2C1321%2Cpage1&invitationId=inv_bd314865-ceec-4751-a874-23e3a576b247 |
-| **Viva Video (Google Drive)** | [https://drive.google.com/drive/folders/1l635MGNOb9CexKeCe2dCQI5QFc_VJPN7?usp=sharing] |
+| **Viva Video (Google Drive)** | https://drive.google.com/drive/folders/1l635MGNOb9CexKeCe2dCQI5QFc_VJPN7?usp=sharing |
 
 
 
