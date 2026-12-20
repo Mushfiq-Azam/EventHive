@@ -377,10 +377,7 @@ Notes:
 | **Entity Relationship Diagram** | https://lucid.app/lucidchart/edd0703a-e748-4c8c-a5d6-d308ce97ddab/edit?viewport_loc=-204%2C-497%2C2663%2C1321%2Cpage1&invitationId=inv_bd314865-ceec-4751-a874-23e3a576b247 |
 | **Viva Video (Google Drive)** | [ADD PUBLIC GOOGLE DRIVE VIVA VIDEO LINK HERE] |
 
-Before submitting, verify that the GitHub repository is public and contains the
-final version of the project, and that the viva video is publicly accessible to
-the evaluator (for example, Google Drive sharing set to "Anyone with the link").
-Check all links in an incognito window.
+
 
 ## Assignment Information
 
